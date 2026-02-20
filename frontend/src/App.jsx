@@ -37,8 +37,8 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage t={t} />} />
           <Route path="/report-stolen" element={<ReportStolenPage t={t} />} />
-          <Route path="/about" element={<StaticPage title={t.navAbout} content="Safe Buy Pakistan helps buyers check and report mobile IMEIs." />} />
-          <Route path="/how-it-works" element={<StaticPage title={t.navHow} content="Enter IMEI, solve reCAPTCHA, and get risk status from our secure records." />} />
+          <Route path="/about" element={<StaticPage title={t.navAbout} content={t.aboutDescription} />} />
+          <Route path="/how-it-works" element={<StaticPage title={t.navHow} content={`${t.howStepOne} ${t.howStepTwo} ${t.howStepThree}`} />} />
           <Route path="/terms" element={<StaticPage title={t.navTerms} content="Use this service responsibly. Reports are reviewed for abuse and legal compliance." />} />
           <Route path="/privacy" element={<StaticPage title={t.navPrivacy} content="We collect only the data needed for anti-theft verification and safety reporting." />} />
           <Route path="/disclaimer" element={<StaticPage title={t.navDisclaimer} content="Results are informational and should be combined with physical verification." />} />

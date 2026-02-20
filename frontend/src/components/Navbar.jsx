@@ -4,7 +4,10 @@ function Navbar({ t, language, onToggleLanguage }) {
   return (
     <header className="navbar">
       <div className="container nav-wrap">
-        <Link to="/" className="logo">{t.brand}</Link>
+        <Link to="/" className="logo" aria-label={t.brand}>
+          <img src="/logo.svg" alt={t.brand} className="logo-image" />
+          <span>{t.brand}</span>
+        </Link>
         <nav>
           <ul className="nav-links">
             <li><Link to="/">{t.navHome}</Link></li>
