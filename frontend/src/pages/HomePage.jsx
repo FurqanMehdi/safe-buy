@@ -61,6 +61,20 @@ function HomePage({ t }) {
           <p>{result.message}</p>
         </article>
       )}
+
+      <section className="info-block">
+        <h2>{t.aboutTitle}</h2>
+        <p>{t.aboutDescription}</p>
+      </section>
+
+      <section className="info-block">
+        <h2>{t.howTitle}</h2>
+        <ol className="steps-list">
+          <li>{t.howStepOne}</li>
+          <li>{t.howStepTwo}</li>
+          <li>{t.howStepThree}</li>
+        </ol>
+      </section>
     </section>
   );
 }

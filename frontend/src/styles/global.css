@@ -11,7 +11,8 @@ main { flex: 1; }
 
 .navbar { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e2e8f0; }
 .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .8rem 0; }
-.logo { text-decoration: none; font-weight: 700; color: #0f172a; }
+.logo { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; font-weight: 700; color: #0f172a; }
+.logo-image { width: 36px; height: 36px; object-fit: contain; }
 .nav-links { display: none; list-style: none; padding: 0; margin: 0; gap: 1rem; }
 .nav-links a { text-decoration: none; color: #334155; }
 .lang-btn, button { background: #0284c7; color: #fff; border: 0; border-radius: .6rem; padding: .65rem .95rem; cursor: pointer; }
@@ -34,6 +35,14 @@ input, textarea { width: 100%; padding: .7rem; border-radius: .5rem; border: 1px
 .footer { border-top: 1px solid #e2e8f0; padding: 1rem 0; background: #fff; }
 .footer-grid { display: grid; gap: .6rem; font-size: .95rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: .8rem; }
+.footer-links a { color: #1e293b; text-decoration: none; }
+.footer-brand-wrap { display: flex; align-items: center; gap: .65rem; }
+.footer-logo { width: 30px; height: 30px; object-fit: contain; }
+
+.info-block { margin-top: 1rem; padding: 1rem; background: #fff; border: 1px solid #e2e8f0; border-radius: .75rem; }
+.info-block h2 { margin: 0 0 .65rem; }
+.info-block p { margin: 0; color: #334155; }
+.steps-list { margin: 0; padding-left: 1.2rem; display: grid; gap: .45rem; color: #334155; }
 
 @media (min-width: 768px) {
   .nav-links { display: flex; }
